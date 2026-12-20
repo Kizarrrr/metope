@@ -1,36 +1,43 @@
 # ============================================================
-# Обновлено: 2026-12-20 04:14:41 МСК
+# Обновлено: 2026-12-20 11:25:23 МСК
 # Недоступный источник: https://etoskam.ru/other
 # Недоступный источник: https://etoskam.ru/whitelist
 # Недоступный источник: https://etoskam.ru/gemini
 # Недоступный источник: https://etoskam.ru/ytm
 # Недоступный источник: https://etoskam.ru/1
-# Собрано: 84195 | Дубликатов: 66786 | Уникальных: 17409
-# Проверено: 14276 | Ответили: 3377 | Отсеяно суммарно: 10899
-#   - не ответили на базовый тест: 10281
-#   - недоступен YouTube: 243
-#   - недоступен Telegram: 59
-#   - недоступен Cloudflare: 316
-# Отсеяно по низкой скорости (<100 КБ за 8 с): 414
-# Отсеяно по лимитам стран и протоколов: 2663
+# Собрано: 88485 | Дубликатов: 68686 | Уникальных: 19799
+# Проверено: 16637 | Ответили: 2839 | Отсеяно суммарно: 13798
+#   - не ответили на базовый тест: 13409
+#   - недоступен YouTube: 252
+#   - недоступен Telegram: 54
+#   - недоступен Cloudflare: 83
+# Отсеяно по низкой скорости (<100 КБ за 8 с): 158
+# Отсеяно по лимитам стран и протоколов: 2381
 # Итого рабочих серверов в подписке: 300
-# Пинг: от 7 ms до 3155 ms (средний: 304 ms)
-# Скорость: от 272.1 до 3186.3 КБ/с (средняя: 557.9 КБ/с)
-# Источники: 1-15 2-7 15-15 18-261 19-2
+# Пинг: от 8 ms до 3398 ms (средний: 267 ms)
+# Скорость: от 302.0 до 3360.2 КБ/с (средняя: 583.6 КБ/с)
+# Источники: 1-11 2-4 4-1 15-17 18-267
 # ============================================================
 
 proxies:
 - name: 🇺🇸 США 01
-  type: ss
-  server: 162.251.61.239
-  port: 19999
+  type: vless
+  server: 216.106.176.123
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
   country: US
 - name: 🇺🇸 США 02
   type: ss
-  server: 162.251.60.117
+  server: 185.230.230.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -38,7 +45,7 @@ proxies:
   country: US
 - name: 🇺🇸 США 03
   type: ss
-  server: 216.106.178.241
+  server: 45.86.51.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -46,7 +53,7 @@ proxies:
   country: US
 - name: 🇺🇸 США 04
   type: ss
-  server: 216.106.178.233
+  server: 23.154.136.113
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -54,7 +61,7 @@ proxies:
   country: US
 - name: 🇺🇸 США 05
   type: ss
-  server: 38.64.138.121
+  server: 142.202.49.69
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -62,7 +69,7 @@ proxies:
   country: US
 - name: 🇺🇸 США 06
   type: ss
-  server: 38.128.66.93
+  server: 38.107.226.46
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -70,38 +77,31 @@ proxies:
   country: US
 - name: 🇺🇸 США 07
   type: ss
-  server: 216.106.178.221
-  port: 19999
+  server: 108.181.133.138
+  port: 443
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: chacha20-ietf-poly1305
+  password: H12pAAJYL
   country: US
 - name: 🇺🇸 США 08
   type: ss
-  server: 216.152.155.240
+  server: 172.111.38.206
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: US
 - name: 🇺🇸 США 09
-  type: vless
-  server: 216.152.155.194
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: ss
+  server: 216.106.176.123
+  port: 19999
   udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: US
 - name: 🇺🇸 США 10
   type: vless
-  server: 162.251.60.30
+  server: 23.154.136.150
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -111,12 +111,12 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
+  client-fingerprint: random
   flow: xtls-rprx-vision
   country: US
 - name: 🇺🇸 США 11
   type: vless
-  server: 38.128.66.160
+  server: 216.106.176.180
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -126,12 +126,12 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   country: US
 - name: 🇺🇸 США 12
   type: vless
-  server: 162.251.60.25
+  server: 185.230.230.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -146,7 +146,7 @@ proxies:
   country: US
 - name: 🇺🇸 США 13
   type: vless
-  server: 38.64.138.241
+  server: 45.86.51.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -161,7 +161,7 @@ proxies:
   country: US
 - name: 🇺🇸 США 14
   type: vless
-  server: 38.64.138.224
+  server: 38.86.135.90
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -176,20 +176,95 @@ proxies:
   country: US
 - name: 🇺🇸 США 15
   type: vless
-  server: 195.211.98.43
-  port: 443
-  uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
+  server: 66.163.122.94
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   network: tcp
-  servername: www.cloudflare.com
+  servername: cloudflare.com
   reality-opts:
-    public-key: xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA
-    short-id: 9c56fddf237e8eaf
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   country: US
 - name: 🇨🇦 Канада 01
+  type: ss
+  server: 178.93.212.171
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CA
+- name: 🇨🇦 Канада 02
+  type: ss
+  server: 178.93.212.225
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CA
+- name: 🇨🇦 Канада 03
+  type: ss
+  server: 178.93.212.90
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CA
+- name: 🇨🇦 Канада 04
+  type: ss
+  server: 178.93.212.126
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CA
+- name: 🇨🇦 Канада 05
+  type: ss
+  server: 178.93.212.117
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CA
+- name: 🇨🇦 Канада 06
+  type: hysteria2
+  server: 66.70.179.198
+  port: 8446
+  password: capadm0121188a:mF0JwWCUwwH2iVUJLhUfDL20
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: B50trH7TnbvvBsqf
+  client-fingerprint: firefox
+  country: CA
+- name: 🇨🇦 Канада 07
+  type: ss
+  server: 178.93.212.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CA
+- name: 🇨🇦 Канада 08
+  type: ss
+  server: 178.93.212.99
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CA
+- name: 🇨🇦 Канада 09
+  type: ss
+  server: 178.93.212.162
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CA
+- name: 🇨🇦 Канада 10
   type: vless
   server: 178.93.212.43
   port: 52014
@@ -204,52 +279,7 @@ proxies:
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   country: CA
-- name: 🇨🇦 Канада 02
-  type: vless
-  server: 178.93.212.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: CA
-- name: 🇨🇦 Канада 03
-  type: vless
-  server: 178.93.212.232
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: CA
-- name: 🇨🇦 Канада 04
-  type: vless
-  server: 178.93.212.115
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: CA
-- name: 🇨🇦 Канада 05
+- name: 🇨🇦 Канада 11
   type: vless
   server: 178.93.212.61
   port: 52014
@@ -261,25 +291,10 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
+  client-fingerprint: random
   flow: xtls-rprx-vision
   country: CA
-- name: 🇨🇦 Канада 06
-  type: vless
-  server: 178.93.212.97
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: CA
-- name: 🇨🇦 Канада 07
+- name: 🇨🇦 Канада 12
   type: vless
   server: 178.93.212.88
   port: 52014
@@ -294,9 +309,94 @@ proxies:
   client-fingerprint: random
   flow: xtls-rprx-vision
   country: CA
-- name: 🇨🇦 Канада 08
+- name: 🇨🇦 Канада 13
   type: vless
-  server: 178.93.212.124
+  server: 178.93.212.232
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: CA
+- name: 🇨🇦 Канада 14
+  type: vless
+  server: 178.93.212.187
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: CA
+- name: 🇨🇦 Канада 15
+  type: vless
+  server: 178.93.212.223
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: CA
+- name: 🇲🇽 Мексика 01
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: MX
+- name: 🇲🇽 Мексика 02
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: MX
+- name: 🇬🇧 Великобритания 01
+  type: ss
+  server: 176.126.194.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: GB
+- name: 🇬🇧 Великобритания 02
+  type: ss
+  server: 176.126.194.45
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: GB
+- name: 🇬🇧 Великобритания 03
+  type: ss
+  server: 176.126.194.36
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: GB
+- name: 🇲🇽 Мексика 03
+  type: vless
+  server: 151.242.20.34
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -308,187 +408,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
   flow: xtls-rprx-vision
-  country: CA
-- name: 🇨🇦 Канада 09
-  type: ss
-  server: 178.93.212.72
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CA
-- name: 🇨🇦 Канада 10
-  type: ss
-  server: 178.93.212.45
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CA
-- name: 🇨🇦 Канада 11
-  type: ss
-  server: 178.93.212.216
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CA
-- name: 🇨🇦 Канада 12
-  type: ss
-  server: 178.93.212.144
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CA
-- name: 🇨🇦 Канада 13
-  type: ss
-  server: 178.93.212.180
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CA
-- name: 🇨🇦 Канада 14
-  type: ss
-  server: 178.93.212.135
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CA
-- name: 🇨🇦 Канада 15
-  type: ss
-  server: 178.93.212.234
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CA
-- name: 🇲🇽 Мексика 01
-  type: ss
-  server: 151.242.20.36
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: MX
-- name: 🇲🇽 Мексика 02
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: MX
-- name: 🇬🇧 Великобритания 01
-  type: ss
-  server: 185.122.130.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: GB
-- name: 🇮🇪 Ирландия 01
-  type: vless
-  server: 185.204.92.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: IE
-- name: 🇬🇧 Великобритания 02
-  type: vless
-  server: 185.122.130.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: GB
-- name: 🇬🇧 Великобритания 03
-  type: ss
-  server: 176.126.194.45
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: GB
 - name: 🇬🇧 Великобритания 04
-  type: ss
-  server: 176.126.194.27
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: GB
-- name: 🇬🇧 Великобритания 05
-  type: ss
-  server: 176.126.192.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: GB
-- name: 🇬🇧 Великобритания 06
-  type: vless
-  server: 185.122.130.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: GB
-- name: 🇮🇪 Ирландия 02
-  type: vless
-  server: 185.204.92.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: IE
-- name: 🇬🇧 Великобритания 07
-  type: vless
-  server: 176.126.194.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: GB
-- name: 🇬🇧 Великобритания 08
   type: vless
   server: 176.126.192.7
   port: 52014
@@ -503,9 +424,9 @@ proxies:
   client-fingerprint: random
   flow: xtls-rprx-vision
   country: GB
-- name: 🇬🇧 Великобритания 09
+- name: 🇬🇧 Великобритания 05
   type: vless
-  server: 176.126.194.34
+  server: 176.126.192.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -515,33 +436,10 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
+  client-fingerprint: random
   flow: xtls-rprx-vision
   country: GB
-- name: 🇬🇧 Великобритания 10
-  type: vless
-  server: 176.126.194.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: GB
-- name: 🇬🇧 Великобритания 11
-  type: ss
-  server: 176.126.194.36
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: GB
-- name: 🇬🇧 Великобритания 12
+- name: 🇬🇧 Великобритания 06
   type: vless
   server: 176.126.194.43
   port: 52014
@@ -556,7 +454,7 @@ proxies:
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   country: GB
-- name: 🇬🇧 Великобритания 13
+- name: 🇬🇧 Великобритания 07
   type: vless
   server: 176.126.194.7
   port: 52014
@@ -571,23 +469,47 @@ proxies:
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   country: GB
-- name: 🇬🇧 Великобритания 14
+- name: 🇬🇧 Великобритания 08
   type: ss
-  server: 142.202.51.52
+  server: 176.126.192.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: GB
-- name: 🇬🇧 Великобритания 15
+- name: 🇬🇧 Великобритания 09
   type: ss
-  server: 38.114.120.48
+  server: 172.99.190.209
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: GB
-- name: 🇨🇴 Колумбия 01
+- name: 🇬🇧 Великобритания 10
+  type: ss
+  server: 185.122.130.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: GB
+- name: 🇬🇧 Великобритания 11
+  type: ss
+  server: 149.7.16.240
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: GB
+- name: 🇬🇧 Великобритания 12
+  type: ss
+  server: 172.99.190.83
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: GB
+- name: 🇨🇴 Колумбия
   type: ss
   server: 78.105.114.18
   port: 19999
@@ -595,35 +517,96 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: CO
-- name: 🇦🇺 Австралия
+- name: 🇮🇪 Ирландия 01
   type: vless
-  server: 192.65.217.123
-  port: 443
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  server: 185.204.92.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
-  network: ws
-  servername: notls.lukongtou.eu.org
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: chrome
-  ws-opts:
-    path: '%2FTelegram-WangCai2'
-    headers:
-      Host: notls.lukongtou.eu.org
-  country: AU
+  flow: xtls-rprx-vision
+  country: IE
+- name: 🇬🇧 Великобритания 13
+  type: vless
+  server: 176.126.194.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: GB
+- name: 🇬🇧 Великобритания 14
+  type: vless
+  server: 176.126.194.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: GB
+- name: 🇬🇧 Великобритания 15
+  type: vless
+  server: 185.122.130.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  country: GB
+- name: 🇮🇪 Ирландия 02
+  type: vless
+  server: 185.204.92.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: IE
 - name: 🇫🇷 Франция 01
-  type: vless
-  server: 185.193.28.123
-  port: 443
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  type: ss
+  server: 178.92.58.54
+  port: 19999
   udp: true
-  tls: true
-  network: ws
-  servername: notls.lukongtou.eu.org
-  client-fingerprint: chrome
-  ws-opts:
-    path: /telegram-wangcai2🇨🇳
-    headers:
-      Host: notls.lukongtou.eu.org
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: FR
+- name: 🇫🇷 Франция 02
+  type: ss
+  server: 178.92.58.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: FR
 - name: 🇳🇱 Нидерланды 01
   type: ss
@@ -633,151 +616,23 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: NL
-- name: 🇫🇷 Франция 02
-  type: ss
-  server: 38.109.228.43
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: FR
 - name: 🇫🇷 Франция 03
   type: ss
-  server: 178.93.91.18
+  server: 178.93.91.9
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: FR
-- name: 🇩🇪 Германия 01
-  type: ss
-  server: 151.242.31.63
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: DE
 - name: 🇫🇷 Франция 04
   type: ss
-  server: 167.17.64.193
+  server: 178.92.58.27
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: FR
-- name: 🇳🇱 Нидерланды 02
-  type: ss
-  server: 89.222.112.210
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: NL
 - name: 🇫🇷 Франция 05
-  type: ss
-  server: 167.17.64.128
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: FR
-- name: 🇳🇱 Нидерланды 03
-  type: ss
-  server: 89.222.112.199
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: NL
-- name: 🇳🇱 Нидерланды 04
-  type: ss
-  server: 5.8.34.93
-  port: 8444
-  udp: true
-  cipher: 2022-blake3-aes-256-gcm
-  password: YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc=
-  country: NL
-- name: 🇫🇷 Франция 06
-  type: ss
-  server: 23.162.152.28
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: FR
-- name: 🇳🇱 Нидерланды 05
-  type: ss
-  server: 89.222.112.203
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: NL
-- name: 🇳🇱 Нидерланды 06
-  type: hysteria2
-  server: 5.129.235.85
-  port: 443
-  password: gf1:gfhysteria2024
-  sni: google.com
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: NL
-- name: 🇩🇪 Германия 02
-  type: ss
-  server: 151.242.31.144
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: DE
-- name: 🇫🇷 Франция 07
-  type: ss
-  server: 38.109.228.46
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: FR
-- name: 🇳🇱 Нидерланды 07
-  type: ss
-  server: 89.222.112.211
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: NL
-- name: 🇳🇱 Нидерланды 08
-  type: vless
-  server: 5.35.44.167
-  port: 443
-  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
-  udp: true
-  tls: true
-  network: tcp
-  servername: nl6.nfnpx.online
-  reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: NL
-- name: 🇳🇱 Нидерланды 09
-  type: ss
-  server: 89.222.112.208
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: NL
-- name: 🇩🇪 Германия 03
-  type: ss
-  server: 151.242.31.135
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: DE
-- name: 🇫🇷 Франция 08
   type: ss
   server: 178.92.58.18
   port: 19999
@@ -785,33 +640,121 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: FR
-- name: 🇫🇷 Франция 09
+- name: 🇲🇪 Черногория 01
   type: ss
-  server: 38.109.228.67
+  server: 104.224.80.123
+  port: 48048
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
+  country: ME
+- name: 🇫🇷 Франция 06
+  type: ss
+  server: 178.92.58.36
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: FR
-- name: 🇳🇱 Нидерланды 10
+- name: 🇫🇷 Франция 07
   type: ss
-  server: 89.222.112.198
+  server: 178.92.58.45
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: FR
+- name: 🇫🇷 Франция 08
+  type: ss
+  server: 79.127.134.247
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: FR
+- name: 🇳🇱 Нидерланды 02
+  type: ss
+  server: 217.217.212.45
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: NL
-- name: 🇸🇪 Швеция 01
-  type: hysteria2
-  server: promo.betust.net
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  sni: promo.betust.net
-  client-fingerprint: firefox
-  country: SE
+- name: 🇳🇱 Нидерланды 03
+  type: ss
+  server: 95.155.131.135
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: NL
+- name: 🇳🇱 Нидерланды 04
+  type: ss
+  server: 89.222.112.208
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: NL
+- name: 🇩🇪 Германия 01
+  type: ss
+  server: 64.204.147.45
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: DE
+- name: 🇳🇱 Нидерланды 05
+  type: ss
+  server: 95.155.131.99
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: NL
+- name: 🇳🇱 Нидерланды 06
+  type: ss
+  server: 95.155.131.171
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: NL
+- name: 🇩🇪 Германия 02
+  type: ss
+  server: 151.242.31.135
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: DE
+- name: 🇳🇱 Нидерланды 07
+  type: ss
+  server: 95.155.131.153
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: NL
+- name: 🇩🇪 Германия 03
+  type: ss
+  server: 151.242.31.162
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: DE
+- name: 🇳🇱 Нидерланды 08
+  type: ss
+  server: 217.217.212.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: NL
 - name: 🇩🇪 Германия 04
   type: ss
-  server: 64.204.147.135
+  server: 64.204.147.27
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -819,7 +762,7 @@ proxies:
   country: DE
 - name: 🇩🇪 Германия 05
   type: ss
-  server: 64.204.147.63
+  server: 151.242.31.153
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -827,7 +770,7 @@ proxies:
   country: DE
 - name: 🇩🇪 Германия 06
   type: ss
-  server: 64.204.147.36
+  server: 151.242.31.27
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -841,331 +784,37 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: DE
-- name: 🇳🇱 Нидерланды 11
-  type: vless
-  server: 181.214.120.121
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  tls: true
-  network: tcp
-  servername: anytype.io
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: NL
 - name: 🇩🇪 Германия 08
   type: ss
-  server: 151.242.31.189
+  server: 151.242.31.63
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: DE
-- name: 🇩🇪 Германия 09
-  type: hysteria2
-  server: 89.163.239.238
-  port: 8445
-  password: capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: lBMApke34h6s7Lsb
-  client-fingerprint: firefox
-  country: DE
-- name: 🇳🇱 Нидерланды 12
-  type: hysteria2
-  server: 5.129.235.85
-  port: 443
-  password: gf1:gfhysteria2024
-  sni: www.linux.com
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: NL
 - name: 🇮🇸 Исландия 01
   type: ss
-  server: 158.173.199.9
+  server: 158.173.199.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: IS
-- name: 🇳🇱 Нидерланды 13
-  type: hysteria2
-  server: 5.129.235.85
-  port: 443
-  password: gf1:gfhysteria2024
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: NL
-- name: 🇹🇯 Таджикистан 01
-  type: ss
-  server: 186.241.190.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: TJ
-- name: 🇪🇪 Эстония 01
-  type: ss
-  server: 158.173.197.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: EE
-- name: 🇲🇪 Черногория 01
-  type: ss
-  server: 104.224.80.123
-  port: 48048
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
-  country: ME
-- name: 🇧🇪 Бельгия 01
-  type: ss
-  server: 82.152.192.162
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: BE
-- name: 🇱🇹 Литва 01
-  type: ss
-  server: 87.86.208.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: LT
-- name: 🇳🇱 Нидерланды 14
-  type: hysteria2
-  server: 5.129.235.85
-  port: 443
-  password: gf1:gfhysteria2024
-  sni: www.bing.com
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: NL
-- name: 🇨🇴 Колумбия 02
+- name: 🇳🇱 Нидерланды 09
   type: vless
-  server: 78.105.114.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: CO
-- name: 🇸🇪 Швеция 02
-  type: hysteria2
-  server: 50.7.38.243
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  sni: promo.betust.net
-  client-fingerprint: firefox
-  country: SE
-- name: 🇳🇱 Нидерланды 15
-  type: vless
-  server: 45.139.51.193
+  server: 146.103.105.32
   port: 8443
-  uuid: 9aceb2b3-0f5a-4896-a6fd-347a4fcdac35
-  udp: true
-  tls: true
-  network: grpc
-  servername: lm.appstop.link
-  reality-opts:
-    public-key: zkglZ9UD3SClrGtVXP1Ie-XvA1gpFStlH_9U02FJc0k
-    short-id: 76ebb1834877415a
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: stats
-  country: NL
-- name: 🇧🇪 Бельгия 02
-  type: ss
-  server: 82.152.192.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: BE
-- name: 🇧🇪 Бельгия 03
-  type: ss
-  server: 82.152.192.218
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: BE
-- name: 🇱🇺 Люксембург 01
-  type: ss
-  server: 158.173.198.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: LU
-- name: 🇱🇻 Латвия 01
-  type: ss
-  server: 87.82.206.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: LV
-- name: 🇧🇪 Бельгия 04
-  type: ss
-  server: 82.152.192.194
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: BE
-- name: 🇮🇪 Ирландия 03
-  type: ss
-  server: 3.250.41.2
-  port: 443
-  udp: true
-  cipher: 2022-blake3-chacha20-poly1305
-  password: bd5OwiUVtzDEjKg67z+PL2g/tz8kZlV7/PugydbKuEA=
-  country: IE
-- name: 🇧🇪 Бельгия 05
-  type: ss
-  server: 82.152.192.53
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: BE
-- name: 🇮🇪 Ирландия 04
-  type: ss
-  server: 46.137.39.8
-  port: 443
-  udp: true
-  cipher: 2022-blake3-chacha20-poly1305
-  password: f+owSIRSImB6o3fYH0GimW5ASEHIpBLOz03VfHd8Sxw=
-  country: IE
-- name: 🇹🇲 Туркменистан 01
-  type: ss
-  server: 212.60.154.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: TM
-- name: 🇨🇭 Швейцария 01
-  type: ss
-  server: 79.127.184.116
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CH
-- name: 🇧🇪 Бельгия 06
-  type: ss
-  server: 82.152.192.103
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: BE
-- name: 🇫🇷 Франция 10
-  type: vless
-  server: 87.85.245.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 9acefc01-f649-42f8-a09e-9d62414f140b
   udp: true
   tls: true
   network: tcp
-  servername: cloudflare.com
+  servername: docs.blog-forme.ru
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+    public-key: nalACuCZjV1sZx7QOH6yAIDio8mFI0FgVKYQvQHBKS4
+    short-id: fb3a5f2d4ca346ed
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-  country: FR
-- name: 🇱🇹 Литва 02
-  type: ss
-  server: 87.86.208.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: LT
-- name: 🇮🇪 Ирландия 05
-  type: ss
-  server: 3.250.10.240
-  port: 443
-  udp: true
-  cipher: 2022-blake3-chacha20-poly1305
-  password: mb6KeGSEgVq/rwEX4CtjrWELOepdsgBojZyWwQ+P+hM=
-  country: IE
-- name: 🇧🇪 Бельгия 07
-  type: ss
-  server: 82.152.192.111
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: BE
-- name: 🇫🇷 Франция 11
-  type: hysteria2
-  server: 62.210.7.139
-  port: 60111
-  password: github.com/Alvin9999-newpac/fanqiang
-  sni: t.me
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: FR
-- name: 🇮🇪 Ирландия 06
-  type: ss
-  server: 3.250.78.235
-  port: 443
-  udp: true
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0COL6OP/TQ4tD6c/hmrbec7Q61gODOEq6QnW9mrgSK4=
-  country: IE
-- name: 🇧🇪 Бельгия 08
-  type: ss
-  server: 82.152.192.39
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: BE
-- name: 🇫🇷 Франция 12
-  type: hysteria2
-  server: 62.210.7.139
-  port: 60111
-  password: github.com/Alvin9999-newpac/fanqiang
-  sni: 62.210.7.139
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: FR
-- name: 🇫🇷 Франция 13
-  type: hysteria2
-  server: 62.210.7.139
-  port: 60111
-  password: github.com/Alvin9999-newpac/fanqiang
-  sni: css.rbxcdn.com
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: FR
-- name: 🇨🇭 Швейцария 02
-  type: ss
-  server: 186.190.215.171
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CH
+  country: NL
 - name: 🇪🇬 Египет 01
   type: ss
   server: 87.83.235.9
@@ -1174,31 +823,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: EG
-- name: 🇮🇸 Исландия 02
-  type: ss
-  server: 158.173.199.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: IS
-- name: 🇨🇭 Швейцария 03
-  type: ss
-  server: 149.50.214.2
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CH
-- name: 🇲🇩 Молдова 01
-  type: ss
-  server: 158.173.196.82
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: MD
-- name: 🇫🇷 Франция 14
+- name: 🇫🇷 Франция 09
   type: vless
   server: 178.92.58.7
   port: 52014
@@ -1213,7 +838,69 @@ proxies:
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   country: FR
-- name: 🇫🇷 Франция 15
+- name: 🇹🇲 Туркменистан 01
+  type: ss
+  server: 212.60.154.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: TM
+- name: 🇧🇪 Бельгия 01
+  type: ss
+  server: 82.152.192.154
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: BE
+- name: 🇲🇩 Молдова 01
+  type: ss
+  server: 158.173.196.82
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: MD
+- name: 🇹🇲 Туркменистан 02
+  type: ss
+  server: 212.60.154.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: TM
+- name: 🇫🇷 Франция 10
+  type: vless
+  server: 178.92.58.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  country: FR
+- name: 🇫🇷 Франция 11
+  type: vless
+  server: 178.92.58.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: FR
+- name: 🇫🇷 Франция 12
   type: vless
   server: 178.92.58.34
   port: 52014
@@ -1225,34 +912,88 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   country: FR
-- name: 🇮🇹 Италия 01
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: IT
-- name: 🇲🇩 Молдова 02
-  type: ss
-  server: 158.173.196.73
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: MD
-- name: 🇮🇪 Ирландия 07
-  type: ss
-  server: 54.194.31.254
+- name: 🇸🇪 Швеция 01
+  type: hysteria2
+  server: 50.7.38.243
   port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  sni: promo.betust.net
+  client-fingerprint: firefox
+  country: SE
+- name: 🇫🇷 Франция 13
+  type: vless
+  server: 178.92.58.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  country: IE
-- name: 🇮🇪 Ирландия 08
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: FR
+- name: 🇨🇭 Швейцария 01
+  type: ss
+  server: 79.127.184.118
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CH
+- name: 🇨🇭 Швейцария 02
+  type: ss
+  server: 79.127.184.116
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CH
+- name: 🇧🇪 Бельгия 02
+  type: ss
+  server: 82.152.192.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: BE
+- name: 🇱🇻 Латвия 01
+  type: ss
+  server: 87.82.206.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: LV
+- name: 🇳🇱 Нидерланды 10
+  type: vless
+  server: 188.166.109.59
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: NL
+- name: 🇨🇭 Швейцария 03
+  type: ss
+  server: 79.127.184.76
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CH
+- name: 🇮🇪 Ирландия 03
   type: ss
   server: 151.245.149.18
   port: 19999
@@ -1261,29 +1002,278 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: IE
 - name: 🇪🇸 Испания 01
+  type: hysteria2
+  server: 212.227.235.66
+  port: 8445
+  password: capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: BRSoROSPGCIHlaUB
+  client-fingerprint: firefox
+  country: ES
+- name: 🇪🇪 Эстония 01
   type: ss
-  server: 93.177.115.18
+  server: 158.173.197.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: EE
+- name: 🇳🇱 Нидерланды 11
+  type: hysteria2
+  server: 146.103.102.187
+  port: 443
+  password: 9acefc01-f649-42f8-a09e-9d62414f140b
+  sni: docs.blog-forme.ru
+  client-fingerprint: firefox
+  country: NL
+- name: 🇪🇸 Испания 02
+  type: ss
+  server: 93.177.115.63
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: ES
-- name: 🇮🇪 Ирландия 09
+- name: 🇫🇷 Франция 14
+  type: vless
+  server: 178.93.91.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: FR
+- name: 🇳🇱 Нидерланды 12
+  type: vless
+  server: 144.31.172.121
+  port: 11443
+  uuid: f585ae56-2841-49a0-880a-ceb609e9b88c
+  udp: true
+  tls: true
+  network: tcp
+  servername: 144.31.172.121
+  reality-opts:
+    public-key: ifZk88fwSuaM-5NYcS2wXeJ3Ieojkj-T0zcuFT7PBkU
+    short-id: cafbe8d6d681140d
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: NL
+- name: 🇩🇪 Германия 09
+  type: hysteria2
+  server: 89.163.239.238
+  port: 8445
+  password: capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: lBMApke34h6s7Lsb
+  client-fingerprint: firefox
+  country: DE
+- name: 🇫🇷 Франция 15
+  type: vless
+  server: 31.97.199.38
+  port: 8443
+  uuid: a0751487-f7c2-4b59-8cee-99b80bbbaf33
+  udp: true
+  tls: true
+  network: tcp
+  servername: africamediaconnect.fr
+  reality-opts:
+    public-key: GcraWawjMdjBJLD_HvSZ3BQuHvFnSWjbesCkMeCaITY
+    short-id: 5b4a12ef7e1694dd
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: FR
+- name: 🇮🇪 Ирландия 04
   type: ss
-  server: 52.215.235.27
+  server: 54.194.21.249
   port: 443
   udp: true
   cipher: 2022-blake3-chacha20-poly1305
-  password: dibUgQJedqouMxGKMenNuMO9Q0c4NuyjDnJtsTQxmnI=
+  password: 22XhmhC5BPBykBJcbjTKBffVeWyEfPsvNHLqZ6P2r1o=
   country: IE
+- name: 🇮🇪 Ирландия 05
+  type: ss
+  server: 3.252.202.155
+  port: 443
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: nMfjVfnaPLK2iOTN9+3flDka1ZouMGN4IWK7YNYxAF4=
+  country: IE
+- name: 🇮🇪 Ирландия 06
+  type: ss
+  server: 3.250.78.235
+  port: 443
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0COL6OP/TQ4tD6c/hmrbec7Q61gODOEq6QnW9mrgSK4=
+  country: IE
+- name: 🇪🇸 Испания 03
+  type: hysteria2
+  server: 212.227.235.66
+  port: 8444
+  password: capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: BRSoROSPGCIHlaUB
+  client-fingerprint: firefox
+  country: ES
+- name: 🇮🇪 Ирландия 07
+  type: ss
+  server: 54.247.42.13
+  port: 443
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 7HstuAK3+nvYIrIEPhfqX4XZ/dZg1+jpegsA44CYfMI=
+  country: IE
+- name: 🇧🇪 Бельгия 03
+  type: ss
+  server: 82.152.192.234
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: BE
+- name: 🇳🇱 Нидерланды 13
+  type: hysteria2
+  server: 171.22.183.158
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  sni: 171.22.183.158
+  client-fingerprint: firefox
+  country: NL
+- name: 🇳🇱 Нидерланды 14
+  type: vless
+  server: 165.231.99.26
+  port: 8443
+  uuid: 291716cb-28cc-4259-8245-931628407981
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: admin.adhara.gripe
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: tcp
+  country: NL
+- name: 🇮🇪 Ирландия 08
+  type: ss
+  server: 3.248.213.57
+  port: 443
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: i+Rqtrc13dE2Zj1pVKhubr5DOCdQmwrf+0lckDsKeWU=
+  country: IE
+- name: 🇮🇪 Ирландия 09
+  type: ss
+  server: 34.244.242.42
+  port: 443
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: OO817QWHMiz5J0f7COziJiOxnn0oLHrmxnSmFwBiY2w=
+  country: IE
+- name: 🇧🇪 Бельгия 04
+  type: ss
+  server: 82.152.192.226
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: BE
+- name: 🇳🇱 Нидерланды 15
+  type: vless
+  server: 51.158.206.26
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  tls: true
+  network: tcp
+  servername: fuck.rkn
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision-udp443
+  country: NL
+- name: 🇱🇹 Литва 01
+  type: ss
+  server: 87.86.208.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: LT
+- name: 🇧🇪 Бельгия 05
+  type: ss
+  server: 82.152.192.194
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: BE
+- name: 🇪🇸 Испания 04
+  type: ss
+  server: 93.177.115.72
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: ES
+- name: 🇩🇪 Германия 10
+  type: hysteria2
+  server: 89.163.239.238
+  port: 8444
+  password: capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: lBMApke34h6s7Lsb
+  client-fingerprint: firefox
+  country: DE
 - name: 🇨🇭 Швейцария 04
   type: ss
-  server: 23.166.88.65
+  server: 79.127.184.89
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: CH
+- name: 🇱🇹 Литва 02
+  type: ss
+  server: 87.86.208.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: LT
+- name: 🇩🇪 Германия 11
+  type: hysteria2
+  server: 89.163.239.238
+  port: 8446
+  password: capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: lBMApke34h6s7Lsb
+  client-fingerprint: firefox
+  country: DE
+- name: 🇧🇪 Бельгия 06
+  type: ss
+  server: 82.152.192.53
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: BE
 - name: 🇨🇭 Швейцария 05
   type: ss
   server: 79.127.184.82
@@ -1292,88 +1282,387 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: CH
-- name: 🇹🇲 Туркменистан 02
+- name: 🇱🇺 Люксембург 01
   type: ss
-  server: 212.60.154.18
+  server: 158.173.198.9
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: TM
-- name: 🇪🇸 Испания 02
-  type: ss
-  server: 93.177.115.36
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: ES
-- name: 🇪🇸 Испания 03
-  type: ss
-  server: 93.177.115.54
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: ES
+  country: LU
 - name: 🇨🇭 Швейцария 06
   type: ss
-  server: 23.166.88.113
+  server: 79.127.184.117
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: CH
-- name: 🇸🇪 Швеция 03
+- name: 🇮🇱 Израиль 01
   type: vless
-  server: 82.41.162.99
+  server: 109.66.98.46
   port: 443
-  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
-  network: xhttp
-  servername: 19636dx.pl15.hollins.pics
+  network: grpc
+  servername: 15b171g.nl7.h1clayd.click
   reality-opts:
-    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
-    short-id: 466cbc3ae8aac71c
-    spider-x: /
-  client-fingerprint: chrome
-  xhttp-opts:
-    path: /b8781628721c
-    host: 19636dx.pl15.hollins.pics
-    mode: auto
-  country: SE
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+  country: IL
+- name: 🇩🇪 Германия 12
+  type: vless
+  server: 170.62.194.104
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  udp: true
+  tls: true
+  network: tcp
+  servername: anytype.io
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: DE
+- name: 🇨🇭 Швейцария 07
+  type: ss
+  server: 23.166.88.174
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CH
+- name: 🇧🇪 Бельгия 07
+  type: ss
+  server: 82.152.192.242
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: BE
+- name: 🇨🇭 Швейцария 08
+  type: ss
+  server: 23.166.88.206
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CH
 - name: 🇮🇪 Ирландия 10
   type: ss
-  server: 63.35.162.253
+  server: 54.77.246.189
   port: 443
   udp: true
   cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  password: BP1iKraGsh6AGVVqWWymOzJGqjWmRyFrOtZBe+vA+Lo=
   country: IE
-- name: 🇪🇸 Испания 04
+- name: 🇱🇹 Литва 03
+  type: vless
+  server: 87.86.208.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  country: LT
+- name: 🇮🇹 Италия 01
   type: ss
-  server: 93.177.115.9
+  server: 202.50.253.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: IT
+- name: 🇱🇺 Люксембург 02
+  type: vless
+  server: 158.173.198.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: LU
+- name: 🇨🇿 Чехия
+  type: ss
+  server: 91.146.124.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: CZ
+- name: 🇩🇪 Германия 13
+  type: vless
+  server: 151.242.31.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  country: DE
+- name: 🇪🇸 Испания 05
+  type: ss
+  server: 93.177.115.45
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: ES
-- name: 🇩🇪 Германия 10
+- name: 🇩🇪 Германия 14
   type: vless
-  server: 37.221.92.230
-  port: 443
-  uuid: d6191293-d0fc-4f2b-8d89-4b94002e80e7
+  server: 64.204.147.187
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   network: tcp
-  servername: jivacu.friends-connected.com
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
   country: DE
+- name: 🇲🇩 Молдова 02
+  type: vless
+  server: 158.173.196.80
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: MD
+- name: 🇩🇪 Германия 15
+  type: vless
+  server: 170.62.194.101
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  udp: true
+  tls: true
+  network: tcp
+  servername: anytype.io
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: DE
+- name: 🇷🇸 Сербия 01
+  type: vless
+  server: 87.86.210.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  country: RS
+- name: 🇧🇪 Бельгия 08
+  type: ss
+  server: 82.152.192.218
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: BE
+- name: 🇮🇪 Ирландия 11
+  type: vless
+  server: 151.245.149.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  country: IE
+- name: 🇪🇸 Испания 06
+  type: ss
+  server: 93.177.115.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: ES
+- name: 🇹🇲 Туркменистан 03
+  type: vless
+  server: 212.60.154.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: TM
+- name: 🇷🇸 Сербия 02
+  type: vless
+  server: 87.86.210.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: RS
+- name: 🇦🇪 ОАЭ 01
+  type: hysteria2
+  server: 128.254.186.163
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 'off'
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  country: AE
+- name: 🇦🇪 ОАЭ 02
+  type: hysteria2
+  server: 128.254.186.213
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 'off'
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  country: AE
+- name: 🇮🇹 Италия 02
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: IT
+- name: 🇦🇪 ОАЭ 03
+  type: hysteria2
+  server: uk-tube-01.stre4m.net
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  country: AE
+- name: 🇱🇻 Латвия 02
+  type: vless
+  server: 87.82.206.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  country: LV
+- name: 🇫🇮 Финляндия 01
+  type: vless
+  server: fin2.nfnpx.online
+  port: 443
+  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  udp: true
+  tls: true
+  network: tcp
+  servername: fin2.nfnpx.online
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+    spider-x: /
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: FI
+- name: 🇦🇪 ОАЭ 04
+  type: hysteria2
+  server: 128.254.186.163
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi%23
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  country: AE
+- name: 🇮🇹 Италия 03
+  type: ss
+  server: 202.50.253.27
+  port: 2999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: IT
+- name: 🇱🇻 Латвия 03
+  type: vless
+  server: 87.82.206.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: LV
+- name: 🇪🇪 Эстония 02
+  type: vless
+  server: 158.173.197.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: EE
 - name: 🇪🇬 Египет 02
   type: vless
   server: 87.83.235.7
@@ -1389,25 +1678,9 @@ proxies:
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   country: EG
-- name: 🇨🇭 Швейцария 07
-  type: ss
-  server: 79.127.184.78
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CH
-- name: 🇨🇭 Швейцария 08
-  type: ss
-  server: 186.190.215.124
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CH
-- name: 🇩🇪 Германия 11
+- name: 🇹🇯 Таджикистан 01
   type: vless
-  server: 151.242.31.160
+  server: 186.241.190.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -1419,7 +1692,420 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-  country: DE
+  country: TJ
+- name: 🇹🇲 Туркменистан 04
+  type: vless
+  server: 212.60.154.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: TM
+- name: 🇦🇪 ОАЭ 05
+  type: hysteria2
+  server: 128.254.186.38
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 127.0.0.1
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  country: AE
+- name: 🇦🇪 ОАЭ 06
+  type: hysteria2
+  server: 128.254.186.82
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 127.0.0.1#%f0%9f%93%b212@oneclickvpnkeysss://ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0@79.127.184.75:19999
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  country: AE
+- name: 🇦🇪 ОАЭ 07
+  type: hysteria2
+  server: 128.254.186.38
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 128.254.186.38
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  country: AE
+- name: 🇧🇪 Бельгия 09
+  type: vless
+  server: 82.152.192.109
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: BE
+- name: 🇦🇪 ОАЭ 08
+  type: hysteria2
+  server: uk-tube-01.stre4m.net
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 127.0.0.1
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  country: AE
+- name: 🇦🇹 Австрия 01
+  type: ss
+  server: 31.77.117.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: AT
+- name: 🇱🇹 Литва 04
+  type: vless
+  server: 87.86.208.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: LT
+- name: 🇦🇹 Австрия 02
+  type: ss
+  server: 154.47.19.33
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: AT
+- name: 🇵🇱 Польша 01
+  type: vless
+  server: 185.138.90.169
+  port: 443
+  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
+  udp: true
+  tls: true
+  network: xhttp
+  servername: pl1.efv.me
+  client-fingerprint: firefox
+  xhttp-opts:
+    path: /api/v2/upload/498aee2dc35eba90cf437ae8
+    mode: stream-one
+  country: PL
+- name: 🇫🇮 Финляндия 02
+  type: vless
+  server: fin2.nfnpx.online
+  port: 443
+  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  udp: true
+  tls: true
+  network: tcp
+  servername: fin2.nfnpx.online
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: FI
+- name: 🇪🇸 Испания 07
+  type: vless
+  server: 93.177.115.88
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: ES
+- name: 🇹🇯 Таджикистан 02
+  type: ss
+  server: 186.241.190.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: TJ
+- name: 🇮🇪 Ирландия 12
+  type: vless
+  server: 151.245.149.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  country: IE
+- name: 🇱🇺 Люксембург 03
+  type: vless
+  server: 158.173.198.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: LU
+- name: 🇧🇷 Бразилия 01
+  type: vless
+  server: 179.253.160.51
+  port: 8443
+  uuid: 5cddd303-5908-4838-b90f-edc5044ff969
+  udp: true
+  tls: true
+  network: tcp
+  servername: nl20.zelviroi.org
+  reality-opts:
+    public-key: ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE
+    short-id: d81829213f791f06
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  country: BR
+- name: 🇮🇸 Исландия 02
+  type: vless
+  server: 158.173.199.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: IS
+- name: 🇧🇪 Бельгия 10
+  type: vless
+  server: 82.152.192.30
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: BE
+- name: 🇪🇸 Испания 08
+  type: ss
+  server: 93.177.115.36
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: ES
+- name: 🇧🇪 Бельгия 11
+  type: vless
+  server: 82.152.192.152
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: BE
+- name: 🇹🇯 Таджикистан 03
+  type: vless
+  server: 186.241.190.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: TJ
+- name: 🇸🇪 Швеция 02
+  type: vless
+  server: 194.45.47.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: SE
+- name: 🇪🇪 Эстония 03
+  type: vless
+  server: 178.130.46.77
+  port: 443
+  uuid: f4e6c89d-42e8-4a96-9a29-99645f97f755
+  udp: true
+  tls: true
+  network: tcp
+  servername: www.netlify.com
+  reality-opts:
+    public-key: 3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do
+    short-id: a0965d38b04e
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: EE
+- name: 🇲🇩 Молдова 03
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: MD
+- name: 🇧🇪 Бельгия 12
+  type: vless
+  server: 82.152.192.58
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: BE
+- name: 🇮🇹 Италия 04
+  type: ss
+  server: 202.50.253.36
+  port: 2999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: IT
+- name: 🇪🇸 Испания 09
+  type: vless
+  server: es1.efv.me
+  port: 443
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  udp: true
+  tls: true
+  network: xhttp
+  servername: es1.efv.me
+  client-fingerprint: chrome
+  xhttp-opts:
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
+    mode: stream-one
+  country: ES
+- name: 🇮🇸 Исландия 03
+  type: ss
+  server: leviko-is2301.shopingggg.ir
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: IS
+- name: 🇦🇹 Австрия 03
+  type: ss
+  server: 154.47.19.43
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: AT
+- name: 🇪🇸 Испания 10
+  type: ss
+  server: 93.177.115.54
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: ES
+- name: 🇨🇭 Швейцария 09
+  type: hysteria2
+  server: 140.238.213.114
+  port: 50160
+  password: 84a506ca5aca505696a454d828420b3f
+  sni: www.bing.com
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  country: CH
+- name: 🇮🇹 Италия 05
+  type: vless
+  server: 82.24.154.217
+  port: 443
+  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
+  udp: true
+  tls: true
+  network: xhttp
+  servername: 19636dx.pl15.hollins.pics
+  reality-opts:
+    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
+    short-id: 466cbc3ae8aac71c
+    spider-x: /
+  client-fingerprint: chrome
+  xhttp-opts:
+    path: /b8781628721c
+    host: 19636dx.pl15.hollins.pics
+    mode: auto
+  country: IT
+- name: 🇮🇹 Италия 06
+  type: ss
+  server: 202.50.253.9
+  port: 2999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: IT
+- name: 🇮🇹 Италия 07
+  type: ss
+  server: 202.50.253.54
+  port: 2999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: IT
+- name: 🇸🇪 Швеция 03
+  type: hysteria2
+  server: promo.betust.net
+  port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  country: SE
 - name: 🇸🇪 Швеция 04
   type: vless
   server: 82.41.162.98
@@ -1439,63 +2125,15 @@ proxies:
     host: 19636dx.pl15.hollins.pics
     mode: auto
   country: SE
-- name: 🇮🇸 Исландия 03
-  type: vless
-  server: 158.173.199.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇮🇹 Италия 08
+  type: ss
+  server: 202.50.253.81
+  port: 19999
   udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: IS
-- name: 🇩🇪 Германия 12
-  type: vless
-  server: 31.59.169.9
-  port: 8443
-  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
-  udp: true
-  tls: true
-  network: tcp
-  servername: de1.seliora.ru
-  reality-opts:
-    public-key: 5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8
-    short-id: 7f3a9c1e5b8d2460
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: DE
-- name: 🇩🇪 Германия 13
-  type: hysteria2
-  server: 89.163.239.238
-  port: 8444
-  password: capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: lBMApke34h6s7Lsb
-  client-fingerprint: firefox
-  country: DE
-- name: 🇧🇷 Бразилия
-  type: vless
-  server: 179.253.160.51
-  port: 8443
-  uuid: 5cddd303-5908-4838-b90f-edc5044ff969
-  udp: true
-  tls: true
-  network: tcp
-  servername: nl20.zelviroi.org
-  reality-opts:
-    public-key: ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE
-    short-id: d81829213f791f06
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-  country: BR
-- name: 🇲🇩 Молдова 03
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: IT
+- name: 🇲🇩 Молдова 04
   type: vless
   server: 158.173.196.71
   port: 52014
@@ -1510,671 +2148,17 @@ proxies:
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   country: MD
-- name: 🇪🇸 Испания 05
+- name: 🇦🇹 Австрия 04
   type: ss
-  server: 93.177.115.63
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: ES
-- name: 🇩🇪 Германия 14
-  type: vless
-  server: 151.242.31.52
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: DE
-- name: 🇪🇸 Испания 06
-  type: ss
-  server: 93.177.115.90
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: ES
-- name: 🇪🇸 Испания 07
-  type: ss
-  server: 93.177.115.72
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: ES
-- name: 🇩🇪 Германия 15
-  type: vless
-  server: 151.242.31.151
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: DE
-- name: 🇹🇲 Туркменистан 03
-  type: vless
-  server: 212.60.154.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: TM
-- name: 🇷🇸 Сербия 01
-  type: vless
-  server: 87.86.210.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: RS
-- name: 🇪🇸 Испания 08
-  type: ss
-  server: 93.177.115.99
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: ES
-- name: 🇫🇮 Финляндия 01
-  type: vless
-  server: fin2.nfnpx.online
-  port: 443
-  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
-  udp: true
-  tls: true
-  network: tcp
-  servername: fin2.nfnpx.online
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-    spider-x: /
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: FI
-- name: 🇦🇪 ОАЭ 01
-  type: hysteria2
-  server: 128.254.186.163
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi%2523
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: AE
-- name: 🇪🇪 Эстония 02
-  type: vless
-  server: 158.173.197.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: EE
-- name: 🇮🇱 Израиль 01
-  type: vless
-  server: 109.66.98.46
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  network: grpc
-  servername: 15b171g.nl7.h1clayd.click
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
-  country: IL
-- name: 🇦🇪 ОАЭ 02
-  type: hysteria2
-  server: 128.254.186.146
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: 'off'
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: AE
-- name: 🇪🇪 Эстония 03
-  type: vless
-  server: 158.173.197.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: EE
-- name: 🇨🇭 Швейцария 09
-  type: vless
-  server: 185.103.164.69
-  port: 8010
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  udp: true
-  tls: true
-  network: xhttp
-  servername: ch3.skskks.top
-  client-fingerprint: firefox
-  xhttp-opts:
-    path: /xh
-    host: ch3.skskks.top
-  country: CH
-- name: 🇫🇮 Финляндия 02
-  type: vless
-  server: fin2.nfnpx.online
-  port: 443
-  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
-  udp: true
-  tls: true
-  network: tcp
-  servername: fin2.nfnpx.online
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: FI
-- name: 🇪🇸 Испания 09
-  type: hysteria2
-  server: 212.227.235.66
-  port: 8445
-  password: capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: BRSoROSPGCIHlaUB
-  client-fingerprint: firefox
-  country: ES
-- name: 🇧🇪 Бельгия 09
-  type: vless
-  server: 82.152.192.168
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: BE
-- name: 🇹🇲 Туркменистан 04
-  type: vless
-  server: 212.60.154.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: TM
-- name: 🇮🇹 Италия 02
-  type: ss
-  server: 202.50.253.54
-  port: 2999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: IT
-- name: 🇮🇸 Исландия 04
-  type: vless
-  server: 158.173.199.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: IS
-- name: 🇨🇭 Швейцария 10
-  type: vless
-  server: 143.246.202.102
-  port: 8010
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  udp: true
-  tls: true
-  network: xhttp
-  servername: ch2.skskks.top
-  client-fingerprint: chrome
-  xhttp-opts:
-    path: /xh
-    host: SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray
-    mode: auto
-  country: CH
-- name: 🇱🇺 Люксембург 02
-  type: vless
-  server: 158.173.198.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: LU
-- name: 🇮🇹 Италия 03
-  type: ss
-  server: 202.50.253.27
-  port: 2999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: IT
-- name: 🇨🇿 Чехия 01
-  type: ss
-  server: 91.146.124.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CZ
-- name: 🇦🇪 ОАЭ 03
-  type: hysteria2
-  server: uk-tube-01.stre4m.net
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: AE
-- name: 🇱🇻 Латвия 02
-  type: vless
-  server: 87.82.206.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: LV
-- name: 🇮🇹 Италия 04
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: IT
-- name: 🇦🇪 ОАЭ 04
-  type: hysteria2
-  server: 128.254.186.38
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: AE
-- name: 🇱🇺 Люксембург 03
-  type: vless
-  server: 158.173.198.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: LU
-- name: 🇦🇪 ОАЭ 05
-  type: hysteria2
-  server: 128.254.186.82
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: 127.0.0.1#%f0%9f%93%b212@oneclickvpnkeysss://ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0@79.127.184.75:19999
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: AE
-- name: 🇭🇰 Гонконг 01
-  type: vless
-  server: 82.24.145.158
-  port: 443
-  uuid: 453ef2b3-5348-4214-8aed-4d684635b1fc
-  udp: true
-  tls: true
-  network: xhttp
-  servername: ad70fbx.nl4.garnetvale.icu
-  reality-opts:
-    public-key: _nAced6S7uyPz0sjigvwEmN7CsYvJMOsumtBnqldEC8
-    short-id: eaf16e75feabc584
-  client-fingerprint: firefox
-  xhttp-opts:
-    path: /c2ebbdd6f634
-    mode: auto
-  country: HK
-- name: 🇱🇹 Литва 03
-  type: vless
-  server: 87.86.208.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: LT
-- name: 🇨🇭 Швейцария 11
-  type: hysteria2
-  server: 140.238.213.114
-  port: 50160
-  password: 84a506ca5aca505696a454d828420b3f
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: CH
-- name: 🇨🇿 Чехия 02
-  type: ss
-  server: 152.233.16.130
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: CZ
-- name: 🇦🇹 Австрия 01
-  type: ss
-  server: 95.177.87.58
+  server: 154.47.19.45
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: AT
-- name: 🇮🇹 Италия 05
-  type: ss
-  server: 202.50.253.29
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: IT
-- name: 🇹🇯 Таджикистан 02
-  type: vless
-  server: 186.241.190.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: TJ
-- name: 🇪🇪 Эстония 04
-  type: vless
-  server: 178.130.46.77
-  port: 443
-  uuid: f4e6c89d-42e8-4a96-9a29-99645f97f755
-  udp: true
-  tls: true
-  network: tcp
-  servername: www.netlify.com
-  reality-opts:
-    public-key: 3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do
-    short-id: a0965d38b04e
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: EE
-- name: 🇪🇸 Испания 10
-  type: vless
-  server: 93.177.115.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: ES
-- name: 🇱🇻 Латвия 03
-  type: vless
-  server: 87.82.206.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: LV
-- name: 🇨🇭 Швейцария 12
-  type: vless
-  server: ch3.skskks.top
-  port: 8010
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  udp: true
-  tls: true
-  network: xhttp
-  servername: ch3.skskks.top
-  client-fingerprint: chrome
-  xhttp-opts:
-    path: /xh
-    host: ch3.skskks.top
-    mode: auto
-  country: CH
-- name: 🇦🇪 ОАЭ 06
-  type: hysteria2
-  server: 128.254.186.163
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: 'off'
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: AE
-- name: 🇹🇯 Таджикистан 03
-  type: vless
-  server: 186.241.190.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: TJ
-- name: 🇧🇪 Бельгия 10
-  type: vless
-  server: 82.152.192.224
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: BE
-- name: 🇲🇩 Молдова 04
-  type: vless
-  server: 158.173.196.80
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: MD
-- name: 🇮🇹 Италия 06
-  type: ss
-  server: 185.164.175.81
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: IT
-- name: 🇷🇸 Сербия 02
-  type: vless
-  server: 87.86.210.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: RS
-- name: 🇮🇹 Италия 07
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: IT
-- name: 🇦🇹 Австрия 02
-  type: ss
-  server: 154.47.19.38
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: AT
-- name: 🇮🇹 Италия 08
-  type: ss
-  server: 202.50.253.18
-  port: 2999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: IT
-- name: 🇧🇪 Бельгия 11
-  type: vless
-  server: 82.152.192.160
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: BE
-- name: 🇧🇪 Бельгия 12
-  type: vless
-  server: 82.152.192.176
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: BE
-- name: 🇵🇱 Польша 01
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: PL
-- name: 🇦🇪 ОАЭ 07
-  type: hysteria2
-  server: 128.254.186.82
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: 128.254.186.82
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: AE
 - name: 🇧🇪 Бельгия 13
   type: vless
-  server: 82.152.192.7
+  server: 82.152.192.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -2187,76 +2171,22 @@ proxies:
   client-fingerprint: random
   flow: xtls-rprx-vision
   country: BE
-- name: 🇧🇪 Бельгия 14
-  type: vless
-  server: 82.152.192.101
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: BE
-- name: 🇦🇪 ОАЭ 08
-  type: hysteria2
-  server: 128.254.186.82
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: 'off'
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: AE
-- name: 🇸🇪 Швеция 05
-  type: vless
-  server: 194.45.47.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: SE
-- name: 🇦🇹 Австрия 03
+- name: 🇮🇹 Италия 09
   type: ss
-  server: 31.77.117.9
+  server: 202.50.253.54
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: AT
-- name: 🇫🇮 Финляндия 03
+  country: IT
+- name: 🇪🇸 Испания 11
   type: ss
-  server: 107.149.35.18
+  server: 80.174.120.9
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: FI
-- name: 🇧🇪 Бельгия 15
-  type: vless
-  server: 82.152.192.109
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: BE
+  country: ES
 - name: 🇹🇷 Турция 01
   type: vless
   server: 144.31.130.96
@@ -2272,47 +2202,17 @@ proxies:
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   country: TR
-- name: 🇵🇱 Польша 02
+- name: 🇲🇪 Черногория 02
   type: ss
-  server: 178.95.224.9
-  port: 19999
+  server: lists.damnsanket.link
+  port: 48048
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: PL
-- name: 🇪🇸 Испания 11
+  cipher: chacha20-ietf-poly1305
+  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
+  country: ME
+- name: 🇧🇪 Бельгия 14
   type: vless
-  server: 93.177.115.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: ES
-- name: 🇮🇪 Ирландия 11
-  type: vless
-  server: 151.245.149.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: IE
-- name: 🇮🇪 Ирландия 12
-  type: vless
-  server: 151.245.149.16
+  server: 82.152.192.101
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -2324,53 +2224,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   client-fingerprint: random
   flow: xtls-rprx-vision
-  country: IE
+  country: BE
 - name: 🇪🇸 Испания 12
-  type: vless
-  server: 93.177.115.79
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: ES
-- name: 🇨🇿 Чехия 03
-  type: vless
-  server: 91.146.124.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: CZ
-- name: 🇪🇸 Испания 13
-  type: vless
-  server: 93.177.115.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: ES
-- name: 🇪🇸 Испания 14
   type: vless
   server: 93.177.115.43
   port: 52014
@@ -2385,9 +2240,9 @@ proxies:
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   country: ES
-- name: 🇨🇭 Швейцария 13
+- name: 🇪🇸 Испания 13
   type: vless
-  server: 178.83.209.97
+  server: 93.177.115.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -2397,72 +2252,172 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: CH
-- name: 🇵🇱 Польша 03
-  type: ss
-  server: 178.95.224.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: PL
-- name: 🇱🇹 Литва 04
-  type: vless
-  server: 87.86.208.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: LT
-- name: 🇪🇸 Испания 15
-  type: vless
-  server: 93.177.115.88
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   country: ES
-- name: 🇸🇪 Швеция 06
-  type: ss
-  server: 151.247.88.54
-  port: 19999
+- name: 🇧🇪 Бельгия 15
+  type: vless
+  server: 82.152.192.208
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: SE
-- name: 🇦🇹 Австрия 04
-  type: ss
-  server: 154.47.19.45
-  port: 19999
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: BE
+- name: 🇫🇮 Финляндия 03
+  type: vless
+  server: 31.76.30.224
+  port: 8010
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: AT
+  tls: true
+  network: xhttp
+  servername: fi1.detectivegame.world
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  xhttp-opts:
+    path: /xh
+    host: fi1.detectivegame.world
+    mode: auto
+  country: FI
+- name: 🇨🇭 Швейцария 10
+  type: vless
+  server: 179.236.128.67
+  port: 8443
+  uuid: 78a6a052-b09d-4004-b6f0-0afcf6dba8cd
+  udp: true
+  tls: true
+  network: grpc
+  servername: cli3211.ch2-dlw31.wcloud.su
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: grpc
+  country: CH
+- name: 🇪🇸 Испания 14
+  type: vless
+  server: 93.177.115.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: ES
 - name: 🇦🇹 Австрия 05
   type: ss
-  server: 31.77.117.18
+  server: 154.47.19.38
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: AT
-- name: 🇨🇭 Швейцария 14
+- name: 🇭🇷 Хорватия 01
+  type: ss
+  server: 82.47.142.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: HR
+- name: 🇸🇪 Швеция 05
+  type: hysteria2
+  server: promo.betust.net
+  port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  sni: promo.betust.net
+  client-fingerprint: firefox
+  country: SE
+- name: 🇳🇴 Норвегия 01
+  type: ss
+  server: 217.79.117.20
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: 'NO'
+- name: 🇦🇱 Албания 01
+  type: vless
+  server: 147.45.221.88
+  port: 443
+  uuid: 59069caf-4a9e-40af-8c1b-38a3ebc1199d
+  udp: true
+  tls: true
+  network: grpc
+  servername: nd2.efv.me
+  client-fingerprint: qq
+  alpn:
+  - h2
+  grpc-opts:
+    grpc-service-name: media.60d44c201fc77d48.SessionGateway
+  country: AL
+- name: 🇨🇭 Швейцария 11
+  type: vless
+  server: 149.50.214.5
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: CH
+- name: 🇸🇰 Словакия 01
+  type: ss
+  server: 178.83.150.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: SK
+- name: 🇳🇴 Норвегия 02
+  type: ss
+  server: 82.40.51.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: 'NO'
+- name: 🇭🇷 Хорватия 02
+  type: ss
+  server: 79.127.144.65
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: HR
+- name: 🇮🇸 Исландия 04
+  type: ss
+  server: 158.173.199.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: IS
+- name: 🇦🇹 Австрия 06
+  type: ss
+  server: 95.177.87.58
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: AT
+- name: 🇨🇭 Швейцария 12
   type: vless
   server: 178.94.213.7
   port: 52014
@@ -2477,248 +2432,7 @@ proxies:
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   country: CH
-- name: 🇸🇪 Швеция 07
-  type: ss
-  server: 151.247.88.81
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: SE
-- name: 🇦🇹 Австрия 06
-  type: ss
-  server: 154.47.19.33
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: AT
-- name: 🇨🇭 Швейцария 15
-  type: vless
-  server: 185.103.164.69
-  port: 8010
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  udp: true
-  tls: true
-  network: xhttp
-  servername: ch3.skskks.top
-  client-fingerprint: firefox
-  alpn:
-  - h2
-  xhttp-opts:
-    path: /xh
-    host: ch3.skskks.top
-    mode: auto
-  country: CH
-- name: 🇮🇹 Италия 09
-  type: vless
-  server: 185.164.175.88
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: IT
-- name: 🇦🇹 Австрия 07
-  type: ss
-  server: 154.47.19.43
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: AT
-- name: 🇳🇴 Норвегия 01
-  type: ss
-  server: 82.40.51.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: 'NO'
-- name: 🇸🇰 Словакия 01
-  type: ss
-  server: 178.83.150.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: SK
-- name: 🇮🇹 Италия 10
-  type: vless
-  server: 81.22.36.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: IT
-- name: 🇸🇰 Словакия 02
-  type: ss
-  server: 217.79.119.67
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: SK
-- name: 🇸🇪 Швеция 08
-  type: hysteria2
-  server: promo.betust.net
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  sni: 127.0.0.1
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: SE
-- name: 🇮🇹 Италия 11
-  type: vless
-  server: 202.50.253.142
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: IT
-- name: 🇮🇹 Италия 12
-  type: vless
-  server: 202.50.253.124
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: IT
-- name: 🇮🇹 Италия 13
-  type: vless
-  server: 202.50.253.106
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: IT
-- name: 🇭🇷 Хорватия 01
-  type: ss
-  server: 82.47.142.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: HR
-- name: 🇷🇴 Румыния 01
-  type: ss
-  server: 172.111.130.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: RO
-- name: 🇮🇹 Италия 14
-  type: vless
-  server: 81.22.36.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    spider-x: /?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: IT
-- name: 🇵🇱 Польша 04
-  type: vless
-  server: 201.58.139.60
-  port: 35443
-  uuid: fb079b64-bdad-4c31-804c-201f623c7d75
-  udp: true
-  tls: true
-  network: tcp
-  servername: plpl4354.skiki.pro
-  reality-opts:
-    public-key: gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE
-    short-id: e0209def94ae5fa0
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: PL
-- name: 🇮🇹 Италия 15
-  type: vless
-  server: 185.164.175.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: IT
-- name: 🇮🇱 Израиль 02
-  type: vless
-  server: 109.66.98.77
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  network: tcp
-  servername: 55661dt.nl15.hopnode.icu
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  client-fingerprint: firefox
-  country: IL
-- name: 🇦🇹 Австрия 08
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  country: AT
-- name: 🇸🇪 Швеция 09
-  type: ss
-  server: 45.159.13.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: SE
-- name: 🇸🇪 Швеция 10
+- name: 🇸🇪 Швеция 06
   type: ss
   server: 45.159.13.9
   port: 19999
@@ -2726,165 +2440,23 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: SE
-- name: 🇵🇱 Польша 05
-  type: vless
-  server: 178.95.224.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  country: PL
-- name: 🇮🇱 Израиль 03
-  type: vless
-  server: e60833x.nl7.h1clayd.click
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  network: xhttp
-  servername: e60833x.nl7.h1clayd.click
-  reality-opts:
-    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
-    short-id: 2d2598d60447a967
-  client-fingerprint: qq
-  xhttp-opts:
-    path: /d20896a4ce30
-    host: e60833x.nl7.h1clayd.click
-    mode: auto
-  country: IL
-- name: 🇱🇻 Латвия 04
-  type: hysteria2
-  server: 104.165.205.42
-  port: 8443
-  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
-  sni: speedtestmark.com
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: LV
-- name: 🇵🇱 Польша 06
-  type: vless
-  server: 185.193.30.94
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  network: ws
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-  country: PL
-- name: 🇲🇪 Черногория 02
+- name: 🇪🇸 Испания 15
   type: ss
-  server: 104.224.80.123
-  port: 48048
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj
-  country: ME
-- name: 🇦🇹 Австрия 09
-  type: vless
-  server: 154.47.19.44
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: AT
-- name: 🇭🇷 Хорватия 02
-  type: vless
-  server: 82.47.142.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: HR
-- name: 🇫🇮 Финляндия 04
-  type: vless
-  server: 107.149.35.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: FI
-- name: 🇵🇱 Польша 07
-  type: vless
-  server: 178.95.224.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: PL
-- name: 🇧🇬 Болгария 01
-  type: ss
-  server: 82.22.99.9
+  server: 151.247.78.45
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: BG
-- name: 🇧🇬 Болгария 02
+  country: ES
+- name: 🇸🇪 Швеция 07
   type: ss
-  server: 82.22.99.18
+  server: 45.159.13.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: BG
-- name: 🇮🇸 Исландия 05
-  type: ss
-  server: leviko-is2301.shopingggg.ir
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: IS
-- name: 🇷🇴 Румыния 02
-  type: hysteria2
-  server: 185.156.44.99
-  port: 443
-  password: gf1:gfhysteria2024
-  sni: 185.156.44.99
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: RO
-- name: 🇸🇪 Швеция 11
+  country: SE
+- name: 🇸🇪 Швеция 08
   type: ss
   server: 138.199.55.243
   port: 19999
@@ -2892,214 +2464,31 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: SE
-- name: 🇭🇷 Хорватия 03
-  type: vless
-  server: 82.47.142.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: HR
-- name: 🇷🇴 Румыния 03
-  type: hysteria2
-  server: 185.156.44.99
-  port: 443
-  password: gf1:gfhysteria2024
-  sni: speedtest.tinkoff.ru
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: RO
-- name: 🇵🇹 Португалия
+- name: 🇸🇪 Швеция 09
   type: ss
-  server: 185.231.233.146
+  server: 151.247.88.54
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: PT
-- name: 🇸🇪 Швеция 12
-  type: vless
-  server: 31.77.144.255
-  port: 8444
-  uuid: 95580a09-cce7-4b62-af74-a514083ba9e4
-  udp: true
-  tls: true
-  network: xhttp
-  servername: www.amd.com
-  reality-opts:
-    public-key: jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ
-    short-id: 635a76c25a4b1820
-  client-fingerprint: firefox
-  xhttp-opts:
-    path: /xh
   country: SE
-- name: 🇸🇪 Швеция 13
-  type: vless
-  server: 151.247.88.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: SE
-- name: 🇸🇪 Швеция 14
-  type: vless
-  server: 151.247.88.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: SE
-- name: 🇷🇴 Румыния 04
-  type: hysteria2
-  server: 185.156.44.99
-  port: 443
-  password: gf1:gfhysteria2024
-  sni: whatsapp.com
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: RO
-- name: 🇹🇼 Тайвань
+- name: 🇵🇱 Польша 02
   type: ss
-  server: 136.176.200.9
+  server: 178.95.224.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: TW
-- name: 🇸🇪 Швеция 15
-  type: vless
-  server: 138.124.86.230
-  port: 48115
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  udp: true
-  tls: true
-  network: grpc
-  servername: 138-124-86-230.sslip.io
-  client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-  country: SE
-- name: 🇫🇮 Финляндия 05
-  type: vless
-  server: 45.15.165.61
-  port: 443
-  uuid: fab71197-5598-4a76-bbae-2fa987aee399
-  udp: true
-  tls: true
-  network: tcp
-  servername: fi.nepulsed.org
-  reality-opts:
-    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
-    short-id: 2d68a3ea032368b8
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  country: FI
-- name: 🇳🇴 Норвегия 02
-  type: vless
-  server: 82.40.51.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: 'NO'
-- name: 🇳🇴 Норвегия 03
-  type: vless
-  server: 84.75.165.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: 'NO'
-- name: 🇷🇴 Румыния 05
-  type: hysteria2
-  server: 185.156.44.99
-  port: 443
-  password: gf1:gfhysteria2024
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: RO
-- name: 🇹🇷 Турция 02
+  country: PL
+- name: 🇦🇹 Австрия 07
   type: ss
-  server: 168.222.66.18
-  port: 19999
+  server: 152.53.1.57
+  port: 8388
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: TR
-- name: 🇯🇵 Япония 01
-  type: ss
-  server: 8.216.19.169
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-  country: JP
-- name: 🇯🇵 Япония 02
-  type: ss
-  server: 47.74.24.29
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-  country: JP
-- name: 🇳🇴 Норвегия 04
-  type: ss
-  server: 217.79.117.20
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: 'NO'
-- name: 🇪🇪 Эстония 05
-  type: vless
-  server: 79.182.72.77
-  port: 443
-  uuid: 63752397-93b6-4508-960e-d02af372e220
-  udp: true
-  tls: true
-  network: tcp
-  servername: 4d4f0et.ee5.tidalnest.shop
-  reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
-  client-fingerprint: chrome
-  country: EE
-- name: 🇵🇱 Польша 08
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  country: AT
+- name: 🇵🇱 Польша 03
   type: vless
   server: 201.58.139.60
   port: 35443
@@ -3115,15 +2504,466 @@ proxies:
   client-fingerprint: firefox
   flow: xtls-rprx-vision
   country: PL
-- name: 🇹🇷 Турция 03
+- name: 🇨🇭 Швейцария 13
+  type: vless
+  server: 143.246.202.102
+  port: 8010
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  udp: true
+  tls: true
+  network: xhttp
+  servername: ch2.skskks.top
+  client-fingerprint: chrome
+  xhttp-opts:
+    path: /xh
+    host: SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray
+    mode: auto
+  country: CH
+- name: 🇨🇭 Швейцария 14
+  type: vless
+  server: 178.83.209.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: CH
+- name: 🇸🇪 Швеция 10
   type: ss
-  server: 168.222.66.9
+  server: 151.247.88.45
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: TR
+  country: SE
+- name: 🇨🇭 Швейцария 15
+  type: vless
+  server: 178.83.209.142
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: CH
+- name: 🇵🇹 Португалия
+  type: ss
+  server: 185.231.233.146
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: PT
+- name: 🇮🇸 Исландия 05
+  type: vless
+  server: 158.173.199.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: IS
+- name: 🇸🇪 Швеция 11
+  type: ss
+  server: 151.247.88.72
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: SE
+- name: 🇵🇱 Польша 04
+  type: vless
+  server: 144.31.4.91
+  port: 443
+  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  udp: true
+  tls: true
+  network: tcp
+  servername: pl2.nfnpx.online
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: PL
+- name: 🇮🇱 Израиль 02
+  type: vless
+  server: e60833x.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  network: xhttp
+  servername: e60833x.nl7.h1clayd.click
+  reality-opts:
+    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
+    short-id: 2d2598d60447a967
+  client-fingerprint: qq
+  xhttp-opts:
+    path: /d20896a4ce30
+    mode: auto
+  country: IL
+- name: 🇮🇹 Италия 10
+  type: vless
+  server: 185.164.175.97
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: IT
+- name: 🇫🇮 Финляндия 04
+  type: vless
+  server: 5.183.253.237
+  port: 443
+  uuid: 4801f849-2af0-408c-8669-e7d3f5b1ee2a
+  udp: true
+  tls: true
+  network: tcp
+  servername: finhip4.lodkirmm.ru
+  reality-opts:
+    public-key: 6fwpt8WW46VND7VgVV5lQSteCUgJsZbRR092VDZ2nFs
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: FI
+- name: 🇫🇮 Финляндия 05
+  type: vless
+  server: 144.31.7.224
+  port: 443
+  uuid: 9e5ca0ff-2d8d-139b-9e4f-c3a82231cfc2
+  udp: true
+  tls: true
+  network: tcp
+  servername: fin5.starmy.store
+  reality-opts:
+    public-key: R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg
+    short-id: 4ea7e74904da4c0f
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  country: FI
+- name: 🇮🇹 Италия 11
+  type: vless
+  server: 81.22.36.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+    spider-x: /?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: IT
+- name: 🇸🇰 Словакия 02
+  type: ss
+  server: 217.79.119.67
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: SK
+- name: 🇵🇱 Польша 05
+  type: vless
+  server: 87.239.135.100
+  port: 443
+  uuid: 71215f7b-ae32-4170-ba7f-82b7eb1c924c
+  udp: true
+  tls: true
+  network: tcp
+  servername: pl4.google-service765.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  flow: xtls-rprx-vision
+  country: PL
+- name: 🇸🇪 Швеция 12
+  type: ss
+  server: 151.247.88.81
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: SE
+- name: 🇫🇮 Финляндия 06
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: FI
+- name: 🇵🇱 Польша 06
+  type: vless
+  server: 201.58.139.60
+  port: 35443
+  uuid: fb079b64-bdad-4c31-804c-201f623c7d75
+  udp: true
+  tls: true
+  network: tcp
+  servername: plpl4354.skiki.pro
+  reality-opts:
+    public-key: gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE
+    short-id: e0209def94ae5fa0
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: PL
+- name: 🇫🇮 Финляндия 07
+  type: vless
+  server: fi1.detectivegame.world
+  port: 8010
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  udp: true
+  tls: true
+  network: xhttp
+  servername: fi1.detectivegame.world
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  xhttp-opts:
+    path: /xh
+    host: fi1.detectivegame.world
+  country: FI
+- name: 🇵🇱 Польша 07
+  type: vless
+  server: pl1.efv.me
+  port: 443
+  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
+  udp: true
+  tls: true
+  network: xhttp
+  servername: pl1.efv.me
+  client-fingerprint: firefox
+  xhttp-opts:
+    path: /api/v2/upload/498aee2dc35eba90cf437ae8
+    mode: stream-one
+  country: PL
+- name: 🇵🇱 Польша 08
+  type: ss
+  server: 178.95.224.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: PL
+- name: 🇸🇪 Швеция 13
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: SE
+- name: 🇮🇹 Италия 12
+  type: vless
+  server: 202.50.253.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  country: IT
+- name: 🇮🇹 Италия 13
+  type: vless
+  server: 185.164.175.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: IT
+- name: 🇮🇹 Италия 14
+  type: vless
+  server: 202.50.253.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  country: IT
+- name: 🇮🇹 Италия 15
+  type: vless
+  server: 202.50.253.142
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: IT
+- name: 🇦🇱 Албания 02
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  country: AL
+- name: 🇦🇱 Албания 03
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
+  country: AL
+- name: 🇦🇹 Австрия 08
+  type: vless
+  server: 154.47.19.44
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: AT
+- name: 🇭🇷 Хорватия 03
+  type: vless
+  server: 82.47.142.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: HR
+- name: 🇦🇱 Албания 04
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+  country: AL
 - name: 🇵🇱 Польша 09
+  type: vless
+  server: 178.95.224.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  country: PL
+- name: 🇦🇹 Австрия 09
+  type: vless
+  server: 62.60.239.64
+  port: 443
+  uuid: 8be01479-c393-53a3-aa52-2793f97f54cc
+  udp: true
+  tls: true
+  network: tcp
+  servername: gateway.icloud.com
+  reality-opts:
+    public-key: Lt3GnE-zQF-EY4k041mX1Dk0CF0MaAF7Z8IvdoynpFE
+    short-id: 702d9123b1ff57d9
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: AT
+- name: 🇦🇱 Албания 05
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
+  country: AL
+- name: 🇧🇷 Бразилия 02
+  type: ss
+  server: 103.14.27.185
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: BR
+- name: 🇦🇱 Албания 06
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
+  country: AL
+- name: 🇭🇷 Хорватия 04
+  type: vless
+  server: 82.47.142.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: HR
+- name: 🇵🇱 Польша 10
   type: vless
   server: pl1.efv.me
   port: 443
@@ -3138,22 +2978,226 @@ proxies:
     host: pl1.efv.me
     mode: stream-one
   country: PL
-- name: 🇫🇮 Финляндия 06
+- name: 🇸🇪 Швеция 14
   type: vless
-  server: 31.76.30.253
+  server: 138.199.55.246
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  country: SE
+- name: 🇷🇴 Румыния 01
+  type: ss
+  server: 172.111.130.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: RO
+- name: 🇸🇪 Швеция 15
+  type: vless
+  server: 151.247.88.79
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: SE
+- name: 🇵🇱 Польша 11
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: PL
+- name: 🇪🇪 Эстония 04
+  type: ss
+  server: 5.253.176.70
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: EE
+- name: 🇦🇹 Австрия 10
+  type: vless
+  server: 62.60.239.64
+  port: 443
+  uuid: eefc315d-5fce-5793-836d-8b00296cc22f
+  udp: true
+  tls: true
+  network: tcp
+  servername: gateway.icloud.com
+  reality-opts:
+    public-key: Lt3GnE-zQF-EY4k041mX1Dk0CF0MaAF7Z8IvdoynpFE
+    short-id: 702d9123b1ff57d9
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: AT
+- name: 🇭🇺 Венгрия 01
+  type: vless
+  server: 87.229.35.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: HU
+- name: 🇫🇮 Финляндия 08
+  type: vless
+  server: fi1.detectivegame.world
   port: 8010
   uuid: 43875cea-4940-4e9c-8362-b3858171968f
   udp: true
   tls: true
   network: xhttp
-  servername: fi2.detectivegame.world
+  servername: fi1.detectivegame.world
   client-fingerprint: chrome
   xhttp-opts:
     path: /xh
-    host: fi2.detectivegame.world
+    host: fi1.detectivegame.world
     mode: auto
   country: FI
-- name: 🇳🇴 Норвегия 05
+- name: 🇫🇮 Финляндия 09
+  type: vless
+  server: 107.149.35.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: FI
+- name: 🇭🇺 Венгрия 02
+  type: vless
+  server: 87.229.35.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: HU
+- name: 🇷🇴 Румыния 02
+  type: ss
+  server: 172.111.130.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: RO
+- name: 🇱🇻 Латвия 04
+  type: vless
+  server: 185.220.223.62
+  port: 8443
+  uuid: 4cd74765-5df7-40e9-b5ce-6e37151bea83
+  udp: true
+  tls: true
+  network: tcp
+  servername: 185.220.223.62
+  client-fingerprint: qq
+  country: LV
+- name: 🇮🇱 Израиль 03
+  type: ss
+  server: 79.176.255.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: IL
+- name: 🇦🇱 Албания 07
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  country: AL
+- name: 🇮🇱 Израиль 04
+  type: ss
+  server: 79.176.255.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: IL
+- name: 🇧🇷 Бразилия 03
+  type: ss
+  server: 151.245.115.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  country: BR
+- name: 🇦🇱 Албания 08
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o=
+  country: AL
+- name: 🇸🇰 Словакия 03
+  type: vless
+  server: 178.83.150.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  country: SK
+- name: 🇭🇺 Венгрия 03
+  type: vless
+  server: leviko-hu2025.shopingggg.ir
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: HU
+- name: 🇳🇴 Норвегия 03
   type: vless
   server: 84.75.165.25
   port: 52014
@@ -3168,38 +3212,69 @@ proxies:
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   country: 'NO'
-- name: 🇯🇵 Япония 03
+- name: 🇹🇷 Турция 02
   type: ss
-  server: 8.216.7.248
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-  country: JP
-- name: 🇪🇪 Эстония 06
-  type: ss
-  server: 5.253.176.70
+  server: 168.222.66.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: EE
-- name: 🇵🇱 Польша 10
+  country: TR
+- name: 🇳🇴 Норвегия 04
   type: vless
-  server: 201.58.190.223
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  server: 82.40.51.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   network: tcp
-  servername: lesson7.schoolpizorbz.xyz
+  servername: cloudflare.com
   reality-opts:
-    public-key: GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE
-    short-id: 2e3656d5425ca623
-  client-fingerprint: ios
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
-  country: PL
-- name: 🇪🇪 Эстония 07
+  country: 'NO'
+- name: 🇱🇻 Латвия 05
+  type: hysteria2
+  server: 104.165.205.42
+  port: 8443
+  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
+  sni: speedtestmark.com
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  country: LV
+- name: 🇳🇴 Норвегия 05
+  type: vless
+  server: 82.40.51.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: 'NO'
+- name: 🇸🇰 Словакия 04
+  type: vless
+  server: 178.83.150.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  country: SK
+- name: 🇪🇪 Эстония 05
   type: vless
   server: 132.243.74.210
   port: 4443
@@ -3216,70 +3291,29 @@ proxies:
     path: /
     mode: auto
   country: EE
-- name: 🇷🇴 Румыния 06
-  type: hysteria2
-  server: 185.156.44.99
-  port: 443
-  password: gf1:gfhysteria2024
-  sni: www.amazon.com
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  country: RO
-- name: 🇭🇰 Гонконг 02
+- name: 🇷🇴 Румыния 03
   type: vless
-  server: e24a18g.de19.corvelin.icu
+  server: 46.28.67.55
   port: 443
-  uuid: 080df59d-ad6f-4379-b7c5-426ae88621a4
-  udp: true
-  tls: true
-  network: grpc
-  servername: e24a18g.de19.corvelin.icu
-  reality-opts:
-    public-key: AYrRP9N6SsUo29D8pB6kaqK7eTvzZX9p3Tp9pR2ROF4
-    short-id: b4d3160d3329ae5f
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 15b333089a87
-  country: HK
-- name: 🇳🇴 Норвегия 06
-  type: vless
-  server: 82.40.51.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
   udp: true
   tls: true
   network: tcp
-  servername: cloudflare.com
+  servername: www.cloudflare.com
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: chrome
+    public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
+    short-id: d06d78e974491b6e
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
-  country: 'NO'
-- name: 🇯🇵 Япония 04
+  country: RO
+- name: 🇺🇦 Украина
   type: ss
-  server: 47.74.27.11
-  port: 5555
+  server: 194.38.23.137
+  port: 51348
   udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-  country: JP
-- name: 🇯🇵 Япония 05
-  type: ss
-  server: 8.216.8.176
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-  country: JP
-- name: 🇯🇵 Япония 06
-  type: ss
-  server: 8.216.4.158
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-  country: JP
+  cipher: chacha20-ietf-poly1305
+  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
+  country: UA
 - name: 🇵🇪 Перу
   type: ss
   server: 82.47.13.18
@@ -3288,51 +3322,27 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   country: PE
-- name: 🇺🇦 Украина
+- name: 🇪🇪 Эстония 06
+  type: vless
+  server: 132.243.74.210
+  port: 8443
+  uuid: f3fc37d0-262c-4545-bfb6-89905405ed14
+  udp: true
+  tls: true
+  network: grpc
+  servername: www.wikipedia.org
+  reality-opts:
+    public-key: sG8kektL5iCVVv6NjR22q3vR78YCuaUhCvKwzLyYBSE
+    short-id: 8c2a1950542261ee
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: www_grpc
+  country: EE
+- name: 🇷🇴 Румыния 04
   type: ss
-  server: 143.244.46.241
+  server: 149.102.239.195
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  country: UA
-- name: 🇫🇮 Финляндия 07
-  type: vless
-  server: 77.83.247.149
-  port: 443
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  udp: true
-  tls: true
-  network: tcp
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  country: FI
-- name: 🇵🇱 Польша 11
-  type: hysteria2
-  server: 91.211.27.231
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  sni: 171.22.183.158
-  client-fingerprint: firefox
-  country: PL
-- name: 🇯🇵 Япония 07
-  type: ss
-  server: 8.209.222.150
-  port: 5555
-  udp: true
-  cipher: aes-256-gcm
-  password: '123456'
-  country: JP
-- name: 🇷🇴 Румыния 07
-  type: hysteria2
-  server: 185.156.44.99
-  port: 443
-  password: gf1:gfhysteria2024
-  sni: google.com
-  skip-cert-verify: true
-  client-fingerprint: firefox
   country: RO
